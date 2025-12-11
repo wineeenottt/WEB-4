@@ -1,0 +1,35 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+}
+
+body:active,
+html:active {
+    background-size: cover !important;
+    transform: none !important;
+}
+
+@media (min-width: 1185px) {
+    .header {
+        font-size: 2rem;
+        gap: 40px;
+    }
+}
+
+@media (min-width: 815px) and (max-width: 1184px) {
+    .header {
+        font-size: 1.5rem;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 814px) {
+    .header {
+        font-size: 1.2rem;
+        gap: 20px;
+        flex-direction: column;
+        text-align: center;
+    }
+}
